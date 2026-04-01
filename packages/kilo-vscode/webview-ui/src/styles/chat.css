@@ -1013,6 +1013,13 @@
   color: var(--vscode-input-foreground);
 }
 
+.prompt-input-highlight-overlay span::after {
+    content: "\00a0"; /* NO-BREAK SPACE */
+    display: inline-block;
+    width: 0;
+    vertical-align: top;
+}
+
 .prompt-input-file-mention {
   color: var(--vscode-textLink-foreground, #3794ff);
 }
